@@ -1,7 +1,7 @@
 
 {
   "name": "morgan-cloudflare",
-  "main": "morgan-pay.js",
+  "main": "morgan-webtoon.js",
   "compatibility_date": "2025-09-01",
   "workers_dev": true,
   "keep_vars": true,
