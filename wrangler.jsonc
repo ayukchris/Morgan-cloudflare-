@@ -1,7 +1,7 @@
 
 {
   "name": "morgan-cloudflare",
-  "main": "morgan-share.js",
+  "main": "morgan-pwa.js",
   "compatibility_date": "2025-09-01",
   "workers_dev": true,
   "keep_vars": true,
