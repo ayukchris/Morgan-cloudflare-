@@ -1,7 +1,7 @@
 
 {
   "name": "morgan-cloudflare",
-  "main": "worker.js",
+  "main": "morgan-pwa.js",
   "compatibility_date": "2025-09-01",
   "workers_dev": true,
   "keep_vars": true,
@@ -12,8 +12,9 @@
   "r2_buckets": [{ "binding": "FILES", "bucket_name": "morgan-cloudflare-files" }],
 
   "vars": {
-    "ADMIN_EMAIL": "ayukchris8@gmail.com",
-    "PAYMENT_MODE": "demo"
+    "ADMIN_EMAIL": "ayukchris8@gmail.com"
   }
+  // PAYMENT_MODE and NOTCHPAY_* are set in the Cloudflare dashboard (Settings > Variables and Secrets),
+  // never here, so deploys don't overwrite them.
   // ADMIN_PASSWORD is a secret: add it in the Cloudflare dashboard (never here)
 }
